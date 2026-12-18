@@ -60,6 +60,7 @@
 | Модель | Accuracy test | F1-macro test |
 
 | DummyClassifier| 0.333  |    0.167     |
+
 | DecisionTree   | 	0.933 |    0.933     |
   
 [Відкрити Notebook](notebooks/PR03_Стадницький_Павло.ipynb)
